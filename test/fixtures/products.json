@@ -1,0 +1,6 @@
+{ "products": [
+  { "handle": "eco-tote", "title": "Eco-Friendly Tote Bag", "body_html": "<p>Our <strong>eco-friendly</strong> tote is <em>carbon neutral</em>: we offset all shipping emissions.</p><img src='/b.png' alt='Planet Approved badge'>", "tags": ["eco-friendly", "bags"] },
+  { "handle": "recycled-hoodie", "title": "Hoodie", "body_html": "<p>Shell made from 60% post-consumer recycled polyester (GRS certified). Packaging recyclable with household paper.</p>", "tags": [] },
+  { "handle": "plain-mug", "title": "Green Ceramic Mug", "body_html": "<p>A durable stoneware mug in forest green. Dishwasher safe. Low impact sports bras sold separately.</p>", "tags": ["green", "mugs"] },
+  { "handle": "bamboo-brush", "title": "Bamboo Toothbrush", "body_html": "<p>100% biodegradable handle. Non-toxic and chemical-free. We will be plastic-free by 2027.</p>", "tags": [] }
+] }

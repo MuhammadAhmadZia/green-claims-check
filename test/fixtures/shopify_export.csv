@@ -1,0 +1,6 @@
+Handle,Title,Body (HTML),Vendor,Tags,Variant SKU
+linen-shirt,Linen Shirt,"<p>Sustainably made from European flax.
+Klimaneutral versandt.</p>",Acme,"linen, shirts",LS-S
+linen-shirt,,,,,LS-M
+linen-shirt,,,,,LS-L
+detergent,Laundry Detergent,<p>Phosphate-free formula. 30% less plastic than our 2023 bottle.</p>,Acme,cleaning,DT-1

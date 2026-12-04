@@ -1,0 +1,54 @@
+{
+  "name": "green-claims-check",
+  "version": "0.1.0",
+  "description": "Find greenwashing risks in your product pages before regulators do. Scans a Shopify or WooCommerce catalog, a CSV export or any page for claims like eco-friendly, carbon neutral, biodegradable or recyclable, and explains each against the EU Empowering Consumers Directive (from 27 Sep 2026), the UK Green Claims Code and the US FTC Green Guides, with a fix. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "green-claims-check": "bin/green-claims-check.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "greenwashing",
+    "green-claims",
+    "empco",
+    "directive-2024-825",
+    "ecgt",
+    "ftc-green-guides",
+    "green-claims-code",
+    "cma",
+    "sustainability",
+    "ecommerce",
+    "shopify",
+    "woocommerce",
+    "compliance",
+    "eco-friendly",
+    "carbon-neutral",
+    "esg"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/green-claims-check",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/green-claims-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/green-claims-check/issues"
+  }
+}
